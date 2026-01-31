@@ -1,0 +1,56 @@
+# Git Repository Link
+
+## Public Repository URL
+[Your Git Repository URL Here]
+
+Example:
+https://github.com/yourusername/singlish-translator-tests
+
+## Instructions to Set Up Git Repository
+
+1. Create a new repository on GitHub/GitLab/Bitbucket
+2. Initialize git in the project folder:
+   ```bash
+   cd singlish-translator-tests
+   git init
+   ```
+
+3. Add all files:
+   ```bash
+   git add .
+   ```
+
+4. Commit the files:
+   ```bash
+   git commit -m "Initial commit: Singlish to Sinhala translator tests"
+   ```
+
+5. Add remote repository:
+   ```bash
+   git remote add origin <your-repository-url>
+   ```
+
+6. Push to repository:
+   ```bash
+   git branch -M main
+   git push -u origin main
+   ```
+
+7. Make sure the repository is set to **PUBLIC**
+
+8. Update this file with your actual repository URL
+
+## Repository Structure
+After pushing, your repository should contain:
+- All test files
+- Configuration files
+- README.md with complete instructions
+- .gitignore file
+
+## Verification
+Before submission, verify that:
+- [ ] Repository is publicly accessible
+- [ ] README.md contains clear installation instructions
+- [ ] All test files are committed
+- [ ] .gitignore is properly configured
+- [ ] Repository can be cloned and tests run successfully
